@@ -1,0 +1,2 @@
+{"status": {"open": {"guides": 1, "directory": 1, "video": 2, "repair": 6, "people": 4, "audit": 55, "desk": 4, "dedupe": 19, "topic": 7, "benchmark": 40, "judge": 1}, "done": 5000, "last_result": "2026-12-11T01:54:06Z", "answers": {"retry": 1753, "applied": 22104, "rejected": 2245, "failed": 10}}, "jobs": []}
+HTTP 200
